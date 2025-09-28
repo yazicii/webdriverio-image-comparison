@@ -11,6 +11,6 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "@wdio/cli": "8.26.1"
+    "@wdio/cli": "9.20.0"
   }
 }
